@@ -223,7 +223,7 @@
         /* PROJECTS */
         #projects {
             background: #fff;
-            padding: 5.5rem 3rem;
+            padding: 5.5rem 3rem 1.1rem;
         }
 
         .project-container {
@@ -327,10 +327,79 @@
             color: #fff;
         }
 
+        /* WORKSHOP */
+        #workshop {
+            background: #fafafa;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            padding: 1.1rem 3rem;
+        }
+
+        .workshop-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .workshop-card {
+            background: #fff;
+            border: 1px solid #e8e8e8;
+            border-radius: 8px;
+            padding: 3rem;
+        }
+
+        .workshop-eyebrow {
+            margin-bottom: 1rem;
+            color: #666;
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .workshop-title {
+            font-size: 1.8rem;
+            font-weight: 500;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+        }
+
+        .workshop-text {
+            max-width: 760px;
+            margin-bottom: 1.25rem;
+            color: #4a4a4a;
+            font-size: 1rem;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .workshop-meta {
+            margin-bottom: 1.75rem;
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .workshop-link {
+            margin-top: 0;
+            white-space: nowrap;
+        }
+
+        .workshop-link svg {
+            flex: none;
+            margin-left: 0.5rem;
+            transition: transform 0.25s ease;
+        }
+
+        .workshop-link:hover svg,
+        .workshop-link:focus-visible svg {
+            transform: translate(2px, -2px);
+        }
+
         /* ABOUT */
         #about {
             position: relative;
-            padding: 5.5rem 3rem;
+            padding: 1.1rem 3rem 5.5rem;
             overflow: hidden;
             background: #1a1a1a;
         }
@@ -602,9 +671,31 @@
             }
 
             #projects,
+            #workshop,
             #about,
             #contact {
                 padding: 4rem 1.5rem;
+            }
+
+            #projects {
+                padding-bottom: 0.8rem;
+            }
+
+            #workshop {
+                padding-top: 0.8rem;
+                padding-bottom: 0.8rem;
+            }
+
+            #about {
+                padding-top: 0.8rem;
+            }
+
+            .workshop-card {
+                padding: 2rem 1.5rem;
+            }
+
+            .workshop-title {
+                font-size: 1.5rem;
             }
 
             .about-card {
@@ -651,6 +742,12 @@
 
             .cta-button {
                 width: min(100%, 280px);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .workshop-link svg {
+                transition: none;
             }
         }
     </style>
@@ -891,10 +988,10 @@
             
                     <p
                         data-en="Result: Achieved 10-25ms faster reference-speed convergence with the selected RL configuration under the tested operating conditions."
-                        data-de="Ergebnis: Mit der ausgewählten RL-Konfiguration wurde unter den getesteten Betriebsbedingungen eine um [genauen verifizierten Wert] schnellere Annäherung an die Sollgeschwindigkeit erreicht."
+                        data-de="Ergebnis: Mit der ausgewählten RL-Konfiguration wurde unter den getesteten Betriebsbedingungen eine um 10-25 ms schnellere Annäherung an die Sollgeschwindigkeit erreicht."
                     >
                         Ergebnis: Mit der ausgewählten RL-Konfiguration wurde unter den getesteten Betriebsbedingungen
-                        eine um 10-25ms schnellere Annäherung an die Sollgeschwindigkeit erreicht.
+                        eine um 10-25 ms schnellere Annäherung an die Sollgeschwindigkeit erreicht.
                     </p>
             
                     <p
@@ -1015,6 +1112,78 @@
 
                     </div>
                 </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKSHOP -->
+    <section id="workshop">
+
+        <div class="workshop-container">
+
+            <div class="workshop-card">
+
+                <p
+                    class="workshop-eyebrow"
+                    data-en="Sharing knowledge"
+                    data-de="Wissen teilen"
+                >
+                    Wissen teilen
+                </p>
+
+                <h2
+                    class="workshop-title"
+                    data-en="MATLAB &amp; Simulink Workshop"
+                    data-de="MATLAB &amp; Simulink Workshop"
+                >
+                    MATLAB &amp; Simulink Workshop
+                </h2>
+
+                <p
+                    class="workshop-text"
+                    data-en="A free, practical learning experience for students and beginners interested in MATLAB and Simulink, with examples and exercises inspired by automotive engineering."
+                    data-de="Ein kostenloses, praxisnahes Lernangebot für Studierende und Einsteiger, die sich für MATLAB und Simulink interessieren – mit Beispielen und Übungen aus dem Automotive-Bereich."
+                >
+                    Ein kostenloses, praxisnahes Lernangebot für Studierende und Einsteiger, die sich für MATLAB und Simulink
+                    interessieren – mit Beispielen und Übungen aus dem Automotive-Bereich.
+                </p>
+
+                <p
+                    class="workshop-meta"
+                    data-en="Self-paced learning · Practical exercises · Automotive applications"
+                    data-de="Selbstgesteuertes Lernen · Praktische Übungen · Automotive-Anwendungen"
+                >
+                    Selbstgesteuertes Lernen · Praktische Übungen · Automotive-Anwendungen
+                </p>
+
+                <a
+                    class="learn-more workshop-link"
+                    href="mailto:bhavanchithambaram@gmail.com?subject=Anfrage%20zum%20MATLAB%20%26%20Simulink%20Workshop&amp;body=Hallo%20Bhavan%2C%0D%0A%0D%0Aich%20interessiere%20mich%20f%C3%BCr%20deinen%20MATLAB%20%26%20Simulink%20Workshop%20und%20w%C3%BCrde%20gerne%20Zugang%20erhalten.%0D%0A%0D%0AMein%20Name%3A%0D%0AStudiengang%20%2F%20Hochschule%20(optional)%3A%0D%0A%0D%0AVielen%20Dank%21"
+                    data-de-href="mailto:bhavanchithambaram@gmail.com?subject=Anfrage%20zum%20MATLAB%20%26%20Simulink%20Workshop&amp;body=Hallo%20Bhavan%2C%0D%0A%0D%0Aich%20interessiere%20mich%20f%C3%BCr%20deinen%20MATLAB%20%26%20Simulink%20Workshop%20und%20w%C3%BCrde%20gerne%20Zugang%20erhalten.%0D%0A%0D%0AMein%20Name%3A%0D%0AStudiengang%20%2F%20Hochschule%20(optional)%3A%0D%0A%0D%0AVielen%20Dank%21"
+                    data-en-href="mailto:bhavanchithambaram@gmail.com?subject=Request%20for%20MATLAB%20%26%20Simulink%20Workshop%20access&amp;body=Hello%20Bhavan%2C%0D%0A%0D%0AI%27m%20interested%20in%20your%20MATLAB%20%26%20Simulink%20workshop%20and%20would%20like%20to%20request%20access.%0D%0A%0D%0AMy%20name%3A%0D%0AField%20of%20study%20%2F%20university%20(optional)%3A%0D%0A%0D%0AThank%20you%21"
+                >
+                    <span
+                        data-en="Request workshop access"
+                        data-de="Workshop-Zugang anfragen"
+                    >
+                        Workshop-Zugang anfragen
+                    </span>
+
+                    <svg
+                        aria-hidden="true"
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                    >
+                        <path d="M7 17L17 7M8 7h9v9"/>
+                    </svg>
+                </a>
 
             </div>
         </div>
@@ -1293,6 +1462,7 @@
             const translatableElements = document.querySelectorAll("[data-en][data-de]");
             const translatableImages = document.querySelectorAll("[data-en-alt][data-de-alt]");
             const valueElements = document.querySelectorAll("[data-en-value][data-de-value]");
+            const hrefElements = document.querySelectorAll("[data-en-href][data-de-href]");
 
             const STORAGE_KEY = "portfolioLanguageV2";
 
@@ -1333,6 +1503,13 @@
                 valueElements.forEach(function (element) {
                     element.value = element.getAttribute(
                         "data-" + language + "-value"
+                    );
+                });
+
+                hrefElements.forEach(function (element) {
+                    element.setAttribute(
+                        "href",
+                        element.getAttribute("data-" + language + "-href")
                     );
                 });
 
