@@ -327,6 +327,104 @@
             color: #fff;
         }
 
+        /* PUBLICATIONS */
+        #publications {
+            background: #fff;
+            padding: 3rem 3rem 1.1rem;
+        }
+
+        .pub-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pub-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 2rem;
+        }
+
+        .pub-card {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            background: #fff;
+            border: 1px solid #e8e8e8;
+            border-radius: 8px;
+            padding: 1.8rem;
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+
+        .pub-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .pub-venue {
+            margin-bottom: 0.6rem;
+            color: #888;
+            font-size: 0.82rem;
+            font-style: italic;
+        }
+
+        .pub-card h3 {
+            margin-bottom: 0.6rem;
+            color: #1a1a1a;
+            font-size: 1.25rem;
+            line-height: 1.4;
+        }
+
+        .pub-card h3 a {
+            text-decoration: none;
+        }
+
+        .pub-card h3 a:hover,
+        .pub-card h3 a:focus-visible {
+            text-decoration: underline;
+        }
+
+        .pub-authors {
+            margin-bottom: 1rem;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        .pub-authors b {
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+
+        .pub-badge {
+            align-self: flex-start;
+            margin-bottom: 1rem;
+            padding: 0.25rem 0.85rem;
+            border-radius: 50px;
+            background: #1a1a1a;
+            color: #fff;
+            font-size: 0.78rem;
+            font-weight: 500;
+        }
+
+        .pub-summary {
+            margin-bottom: 1.2rem;
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.65;
+        }
+
+        .pub-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin-top: auto;
+        }
+
+        .pub-actions .learn-more {
+            margin-top: 0;
+        }
+
         /* WORKSHOP */
         #workshop {
             background: #fafafa;
@@ -625,6 +723,7 @@
             }
 
             .project-grid,
+            .pub-grid,
             .contact-content {
                 grid-template-columns: 1fr;
             }
@@ -671,6 +770,7 @@
             }
 
             #projects,
+            #publications,
             #workshop,
             #about,
             #contact {
@@ -678,6 +778,11 @@
             }
 
             #projects {
+                padding-bottom: 0.8rem;
+            }
+
+            #publications {
+                padding-top: 2rem;
                 padding-bottom: 0.8rem;
             }
 
@@ -776,6 +881,14 @@
             </a>
 
             <nav aria-label="Hauptnavigation">
+
+                <a
+                    href="#publications"
+                    data-en="Publications"
+                    data-de="Publikationen"
+                >
+                    Publikationen
+                </a>
 
                 <a
                     href="#about"
@@ -932,10 +1045,10 @@
             
                     <p
                         class="publication"
-                        data-en="EAI — 2023 International Conference · 2,400+ downloads"
-                        data-de="EAI — Internationale Konferenz 2023 · 2.400+ Downloads"
+                        data-en="EAI — 2023 International Conference · 2,500+ downloads"
+                        data-de="EAI — Internationale Konferenz 2023 · 2.500+ Downloads"
                     >
-                        EAI — Internationale Konferenz 2023 · 2.400+ Downloads
+                        EAI — Internationale Konferenz 2023 · 2.500+ Downloads
                     </p>
             
                     <p
@@ -1114,6 +1227,165 @@
                         >
                             Werkzeuge: MATLAB · Simulink · Batteriemodellierung
                         </p>
+
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+
+        <div class="pub-container">
+
+            <h2
+                class="section-title"
+                data-en="Publications"
+                data-de="Publikationen"
+            >
+                Publikationen
+            </h2>
+
+            <div class="pub-grid">
+
+                <!-- 1. ACC (EAI 2023) -->
+                <article class="pub-card">
+
+                    <p
+                        class="pub-venue"
+                        data-en="EAI — 2023 International Conference"
+                        data-de="EAI — Internationale Konferenz 2023"
+                    >
+                        EAI — Internationale Konferenz 2023
+                    </p>
+
+                    <h3>
+                        <a
+                            href="https://eudl.eu/doi/10.4108/eai.17-11-2023.2342869"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Modelling, Simulation and Virtual Validation of Adaptive Cruise Control (ACC) Algorithm based on Sensor Fusion
+                        </a>
+                    </h3>
+
+                    <p class="pub-authors">
+                        <span
+                            data-en="Co-author:"
+                            data-de="Co-Autor:"
+                        >Co-Autor:</span>
+                        <b>Bhavan Chithambaram</b>
+                    </p>
+
+                    <span
+                        class="pub-badge"
+                        data-en="2,500+ downloads"
+                        data-de="2.500+ Downloads"
+                    >
+                        2.500+ Downloads
+                    </span>
+
+                    <p
+                        class="pub-summary"
+                        data-en="Sensor-fusion-based adaptive cruise control in MATLAB/Simulink using radar and camera data, with Stateflow control logic and closed-loop virtual validation."
+                        data-de="Sensorfusionsbasierte adaptive Geschwindigkeitsregelung in MATLAB/Simulink mit Radar- und Kameradaten, Stateflow-Steuerlogik und geschlossener virtueller Validierung."
+                    >
+                        Sensorfusionsbasierte adaptive Geschwindigkeitsregelung in MATLAB/Simulink mit Radar- und Kameradaten,
+                        Stateflow-Steuerlogik und geschlossener virtueller Validierung.
+                    </p>
+
+                    <div class="pub-actions">
+
+                        <a
+                            href="https://eudl.eu/doi/10.4108/eai.17-11-2023.2342869"
+                            class="learn-more"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-en="View publication"
+                            data-de="Zur Veröffentlichung"
+                        >
+                            Zur Veröffentlichung
+                        </a>
+
+                        <a
+                            href="reports/ACC_portfolio_report_DE&EN.pdf"
+                            class="learn-more"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-en="View Report"
+                            data-de="Zum Bericht"
+                        >
+                            Projektbericht
+                        </a>
+
+                    </div>
+                </article>
+
+                <!-- 2. PMSM FOC (IEEE 2022) -->
+                <article class="pub-card">
+
+                    <p
+                        class="pub-venue"
+                        data-en="IEEE Xplore — 2022 International Conference"
+                        data-de="IEEE Xplore — Internationale Konferenz 2022"
+                    >
+                        IEEE Xplore — Internationale Konferenz 2022
+                    </p>
+
+                    <h3>
+                        <a
+                            href="https://ieeexplore.ieee.org/document/10047821"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Improvised FOC and Speed Estimation of PMSM using Reinforcement Learning and Neural Networks
+                        </a>
+                    </h3>
+
+                    <p class="pub-authors">
+                        <span
+                            data-en="Co-author:"
+                            data-de="Co-Autor:"
+                        >Co-Autor:</span>
+                        <b>Bhavan Chithambaram</b>
+                    </p>
+
+                    <span class="pub-badge">Best Paper Award</span>
+
+                    <p
+                        class="pub-summary"
+                        data-en="Sensorless field-oriented control of an IPMSM with ANN-based estimation and TD3 reinforcement learning, reaching the reference speed 10–25 ms faster in the tested conditions."
+                        data-de="Sensorlose feldorientierte Regelung einer IPMSM mit ANN-basierter Schätzung und TD3-Reinforcement-Learning, mit 10–25 ms schnellerer Annäherung an die Sollgeschwindigkeit unter den getesteten Bedingungen."
+                    >
+                        Sensorlose feldorientierte Regelung einer IPMSM mit ANN-basierter Schätzung und TD3-Reinforcement-Learning,
+                        mit 10–25 ms schnellerer Annäherung an die Sollgeschwindigkeit unter den getesteten Bedingungen.
+                    </p>
+
+                    <div class="pub-actions">
+
+                        <a
+                            href="https://ieeexplore.ieee.org/document/10047821"
+                            class="learn-more"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-en="View publication"
+                            data-de="Zur Veröffentlichung"
+                        >
+                            Zur Veröffentlichung
+                        </a>
+
+                        <a
+                            href="reports/FOC_portfolio_report_DE&EN.pdf"
+                            class="learn-more"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-en="View Report"
+                            data-de="Zum Bericht"
+                        >
+                            Projektbericht
+                        </a>
 
                     </div>
                 </article>
