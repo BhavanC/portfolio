@@ -691,7 +691,6 @@
             gap: 2rem;
             max-width: 1200px;
             margin: 0 auto;
-            padding: 0 3rem;
         }
 
         .footer-name {
@@ -732,6 +731,13 @@
             height: 18px;
             display: block;
             fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        .email-icon {
+            width: 18px;
+            height: 18px;
+            display: block;
             flex-shrink: 0;
         }
 
@@ -1619,8 +1625,24 @@
                         Standort: Deutschland
                     </p>
 
-                    <a href="mailto:bhavanchithambaram@gmail.com">
-                        bhavanchithambaram@gmail.com
+                    <a class="social-link" href="mailto:bhavanchithambaram@gmail.com">
+
+                        <svg class="email-icon"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+                    
+                            <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            <path d="m3 7 9 6 9-6"/>
+                    
+                        </svg>
+                    
+                        <span>bhavanchithambaram@gmail.com</span>
+                    
                     </a>
 
                     <!-- LinkedIn -->
